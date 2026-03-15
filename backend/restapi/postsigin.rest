@@ -1,0 +1,18 @@
+POST http://localhost:5000/api/v1/auth/signin
+Content-Type: application/json
+
+{
+    "email": "user@example.com",
+    "password": "yourpassword123"
+}
+
+###
+
+POST http://localhost:5000/api/v1/auth/signup
+Content-Type: application/json
+
+{
+     "username": "testuser",
+    "email": "user@example.com",
+    "password": "yourpassword123"
+}

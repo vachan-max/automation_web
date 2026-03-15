@@ -17,6 +17,7 @@ const LoginPage = () => {
       // In a real app, you'd save the token to localStorage/context
       console.log('Success!', data);
       alert(`Success! Your token is: ${data.token}`);
+      console.log(email,password)
     } catch (err) {
       setError(err.response?.data?.message || 'An error occurred');
     }
